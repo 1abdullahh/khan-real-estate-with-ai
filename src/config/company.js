@@ -11,7 +11,7 @@ export const COMPANY_CONFIG = {
   whatsappPlaceholderNumber: '923315315733',
   copyrightYear: 2026,
   // n8n chat trigger (Embedded mode). The workflow must be active.
-  chatWebhookUrl: 'https://helo42w234.app.n8n.cloud/webhook/d369e665-bd7d-478d-92a1-ed08fd898443/chat',
+  chatWebhookUrl: 'https://ojhfejd.app.n8n.cloud/webhook/6b26b9bb-9168-4aff-9648-ead5cec916c9/chat',
 };
 
 /**
